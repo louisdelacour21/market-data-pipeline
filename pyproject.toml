@@ -1,0 +1,21 @@
+[project]
+name = "mdq"
+version = "0.1.0"
+description = "Market data pipeline with quality control, bitemporal storage and a daily sign-off"
+requires-python = ">=3.10"
+dependencies = ["duckdb", "pandas", "numpy", "pyyaml", "pydantic>=2", "httpx", "tenacity", "pandas_market_calendars", "holidays", "yfinance", "jinja2", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+mdq = "mdq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not contract'"
+markers = ["contract: hits the live ECB and Treasury endpoints"]
+pythonpath = ["src"]

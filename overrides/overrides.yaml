@@ -1,0 +1,3 @@
+# A reviewed exception. Without an entry here an ERROR keeps the day BLOCKED.
+# Add one in a pull request: series, date, check, reason, reviewed_by.
+overrides: []
