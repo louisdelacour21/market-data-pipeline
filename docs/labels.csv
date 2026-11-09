@@ -1,0 +1,117 @@
+id,check,severity,series,date,label,why
+1,cross_source,WARN,ECB_EURUSD,2011-05-05,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+2,cross_source,WARN,ECB_EURUSD,2015-05-13,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+3,cross_source,WARN,ECB_EURUSD,2022-10-21,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+4,cross_source,WARN,FRED_DEXUSEU,2012-08-02,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+5,cross_source,WARN,FRED_DEXUSEU,2015-04-29,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+6,cross_source,WARN,FRED_DEXUSEU,2016-06-03,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+7,cross_source,WARN,FRED_DEXUSEU,2022-09-13,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+8,cross_source,WARN,FRED_DEXUSEU,2022-09-28,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+9,cross_source,WARN,FRED_DEXUSEU,2022-10-21,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+10,cross_source,WARN,YF_EURUSD,2010-05-18,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+11,cross_source,WARN,YF_EURUSD,2011-04-20,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+12,cross_source,WARN,YF_EURUSD,2020-03-19,N,Two independent fixings taken at different times of day differ by 1.2-2 % on a volatile day; both values are right
+13,frozen,WARN,FRED_DCOILBRENTEU,2015-04-06,D,Brent repeated 55.73 for three sessions while WTI moved +6 %: a stale source value
+14,frozen,WARN,FRED_DGS2,2020-05-01,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+15,frozen,WARN,FRED_DGS3MO,2011-11-16,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+16,frozen,WARN,FRED_DGS3MO,2013-06-21,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+17,frozen,WARN,FRED_DGS3MO,2024-07-22,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+18,frozen,WARN,FRED_DGS3MO,2025-03-28,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+19,frozen,WARN,FRED_DGS5,2020-05-05,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+20,frozen,WARN,UST_2Y,2020-05-01,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+21,frozen,WARN,UST_2Y,2023-07-19,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+22,frozen,WARN,UST_30Y,2015-11-27,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+23,frozen,WARN,UST_3M,2011-09-21,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+24,frozen,WARN,UST_3M,2015-06-26,N,"Frozen run of a Treasury yield; the second Treasury series carries the same run, so it is the published value (zero bound or quiet market)"
+25,jump,WARN,ECB_EURCHF,2015-06-05,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+26,jump,WARN,ECB_EURUSD,2015-04-30,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+27,jump,WARN,FRED_DEXUSEU,2025-03-05,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+28,jump,WARN,FRED_DGS3MO,2022-09-13,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+29,jump,WARN,FRED_VIXCLS,2011-08-04,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+30,jump,WARN,FRED_VIXCLS,2020-02-27,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+31,jump,WARN,YF_BTC,2019-05-13,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+32,jump,WARN,YF_BTC,2019-10-25,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+33,jump,WARN,YF_SPX,2018-02-09,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+34,jump,WARN,YF_SPX,2018-03-23,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+35,jump,WARN,YF_SX5E,2020-05-18,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+36,jump,WARN,YF_SX5E,2021-11-26,M,Genuine large move (known market event or a move the neighbour shows too); a reviewer confirms it in seconds
+37,lag_shift,WARN,ECB_YC_2Y,2015-01-23,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+38,lag_shift,WARN,FRED_DCOILWTICO,2016-06-01,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+39,lag_shift,WARN,YF_HSI,2016-08-30,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+40,lag_shift,WARN,YF_HSI,2016-09-01,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+41,lag_shift,WARN,YF_HSI,2021-01-13,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+42,lag_shift,WARN,YF_HSI,2021-01-14,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+43,lag_shift,WARN,YF_HSI,2021-01-15,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+44,lag_shift,WARN,YF_N225,2017-10-25,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+45,lag_shift,WARN,YF_N225,2024-11-19,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+46,lag_shift,WARN,YF_SPX,2015-12-02,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+47,lag_shift,WARN,YF_SX5E,2021-03-17,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+48,lag_shift,WARN,YF_SX5E,2024-12-23,N,"Lag-shift alert on an index or fixing whose close time differs from its neighbours' (time-zone structure), not a shifted block"
+49,missing,WARN,ECB_SV_BETA0,2015-12-24,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+50,missing,WARN,ECB_YC_2Y,2015-12-24,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+51,missing,WARN,FRED_DCOILBRENTEU,2018-12-31,U,Source gap on a normal business day; I could not establish the cause
+52,missing,WARN,FRED_DCOILBRENTEU,2022-12-27,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+53,missing,WARN,FRED_DCOILBRENTEU,2025-08-25,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+54,missing,WARN,FRED_DCOILBRENTEU,2025-12-26,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+55,missing,WARN,FRED_DCOILWTICO,2024-03-29,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+56,missing,WARN,FRED_DEXUSUK,2019-02-20,U,Source gap on a normal business day; I could not establish the cause
+57,missing,WARN,FRED_VIXCLS,2018-12-05,C,"No value because the source does not publish that day; the cause is the series calendar (UK or US holiday, closure), not the data"
+58,missing,WARN,YF_SX5E,2012-05-17,U,Source gap on a normal business day; I could not establish the cause
+59,missing,WARN,YF_SX5E,2013-05-20,U,"Whit Monday: exchanges partly closed, cause not established"
+60,missing,WARN,YF_SX5E,2018-01-02,U,Source gap on a normal business day; I could not establish the cause
+61,peer_residual,WARN,ECB_YC_1Y,2022-07-15,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+62,peer_residual,WARN,ECB_YC_30Y,2015-01-06,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+63,peer_residual,WARN,ECB_YC_5Y,2020-03-16,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+64,peer_residual,WARN,FRED_DCOILBRENTEU,2020-04-02,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+65,peer_residual,WARN,FRED_DCOILWTICO,2020-03-09,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+66,peer_residual,WARN,FRED_DCOILWTICO,2020-03-18,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+67,peer_residual,WARN,FRED_DCOILWTICO,2026-03-18,U,Brent and WTI diverge in 2026 and I cannot verify the 2026 prices
+68,peer_residual,WARN,FRED_DCOILWTICO,2026-04-09,U,Brent and WTI diverge in 2026 and I cannot verify the 2026 prices
+69,peer_residual,WARN,UST_10Y,2022-07-11,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+70,peer_residual,WARN,UST_2Y,2018-05-29,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+71,peer_residual,WARN,UST_5Y,2021-02-25,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+72,peer_residual,WARN,YF_BTC,2019-05-11,M,"Genuine move far larger than the neighbours' composite implies (crisis day, central bank or news); real but unexplained by the peers"
+73,round_trip,ERROR,ECB_EURCHF,2010-05-10,U,One-day reversal on a quiet pair or rate; real episode plausible but not verified
+74,round_trip,ERROR,ECB_EURCHF,2013-05-22,U,One-day reversal on a quiet pair or rate; real episode plausible but not verified
+75,round_trip,ERROR,ECB_EURCHF,2015-02-27,U,One-day reversal on a quiet pair or rate; real episode plausible but not verified
+76,round_trip,ERROR,ECB_EURGBP,2013-02-25,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+77,round_trip,ERROR,FRED_DGS3MO,2020-03-09,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+78,round_trip,ERROR,FRED_VIXCLS,2010-05-07,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+79,round_trip,ERROR,FRED_VIXCLS,2011-08-08,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+80,round_trip,ERROR,FRED_VIXCLS,2018-02-05,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+81,round_trip,ERROR,UST_3M,2022-06-14,U,One-day reversal on a quiet pair or rate; real episode plausible but not verified
+82,round_trip,ERROR,YF_BTC,2019-06-26,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+83,round_trip,ERROR,YF_SPX,2018-02-05,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+84,round_trip,ERROR,YF_SPX,2020-03-10,M,"One-day reversal that is a real market episode (flash crash, volatility spike, election); the check raised an ERROR that blocks the sign-off"
+85,scale_break,ERROR,FRED_DCOILWTICO,2020-04-20,M,"WTI settled at -37.63 on 2020-04-20: genuine, the check is right to stop and ask for a reviewed override"
+86,scale_break,ERROR,FRED_DCOILWTICO,2020-04-21,M,"WTI settled at -37.63 on 2020-04-20: genuine, the check is right to stop and ask for a reviewed override"
+87,stale,ERROR,FRED_DCOILWTICO,2026-11-05,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+88,stale,WARN,FRED_DGS10,2026-11-06,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+89,stale,WARN,FRED_DGS30,2026-11-06,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+90,stale,WARN,FRED_DGS3MO,2026-11-06,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+91,stale,WARN,FRED_DGS5,2026-11-06,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+92,stale,WARN,FRED_VIXCLS,2026-11-06,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+93,stale,WARN,UST_10Y,2026-11-09,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+94,stale,WARN,UST_2Y,2026-11-09,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+95,stale,WARN,UST_30Y,2026-11-09,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+96,stale,WARN,UST_5Y,2026-11-09,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+97,stale,WARN,YF_HSI,2026-11-09,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+98,stale,WARN,YF_N225,2026-11-09,C,"True: the store was last refreshed on 2026-11-06, so the series is late at the as-of date; operational, not a data defect"
+99,svensson,ERROR,ECB_YC_10Y,2022-06-23,D,"Published yields differ from the curve recomputed from the published parameters by 0.3-5.6 bp on one day, on all six tenors"
+100,svensson,ERROR,ECB_YC_1Y,2022-06-23,D,"Published yields differ from the curve recomputed from the published parameters by 0.3-5.6 bp on one day, on all six tenors"
+101,svensson,ERROR,ECB_YC_2Y,2022-06-23,D,"Published yields differ from the curve recomputed from the published parameters by 0.3-5.6 bp on one day, on all six tenors"
+102,svensson,ERROR,ECB_YC_30Y,2022-06-23,D,"Published yields differ from the curve recomputed from the published parameters by 0.3-5.6 bp on one day, on all six tenors"
+103,svensson,ERROR,ECB_YC_3M,2022-06-23,D,"Published yields differ from the curve recomputed from the published parameters by 0.3-5.6 bp on one day, on all six tenors"
+104,svensson,ERROR,ECB_YC_5Y,2022-06-23,D,"Published yields differ from the curve recomputed from the published parameters by 0.3-5.6 bp on one day, on all six tenors"
+105,unexpected,WARN,FRED_DCOILBRENTEU,2012-11-12,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+106,unexpected,WARN,FRED_DCOILBRENTEU,2020-01-20,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+107,unexpected,WARN,FRED_DCOILBRENTEU,2022-05-30,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+108,unexpected,WARN,FRED_DCOILBRENTEU,2022-11-24,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+109,unexpected,WARN,FRED_DCOILWTICO,2010-11-11,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+110,unexpected,WARN,FRED_DGS3MO,2015-04-03,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+111,unexpected,WARN,FRED_VIXCLS,2011-10-10,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+112,unexpected,WARN,FRED_VIXCLS,2018-10-08,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+113,unexpected,WARN,FRED_VIXCLS,2022-11-24,U,A VIX value on a US exchange holiday; I could not establish why the source has one
+114,unexpected,WARN,FRED_VIXCLS,2023-02-20,U,A VIX value on a US exchange holiday; I could not establish why the source has one
+115,unexpected,WARN,FRED_VIXCLS,2023-11-10,C,"A value on a day our calendar calls closed, but the market traded; the cause is the series calendar"
+116,unexpected,WARN,FRED_VIXCLS,2026-06-19,U,A VIX value on a US exchange holiday; I could not establish why the source has one

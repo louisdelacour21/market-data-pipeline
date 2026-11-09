@@ -1,3 +1,9 @@
 # A reviewed exception. Without an entry here an ERROR keeps the day BLOCKED.
-# Add one in a pull request: series, date, check, reason, reviewed_by.
+# Add one in a pull request. Every field is required and checked in CI (`mdq check-overrides`):
+#   - series:   catalog id
+#     date:     2026-01-15            # the day of the finding
+#     check:    jump                  # the check that fired
+#     reason:   "Confirmed against the ECB press release, genuine move."   # at least 15 characters
+#     reviewer: someone-other-than-the-author
+#     expires:  2026-02-15            # at most 90 days after the date; afterwards the finding comes back
 overrides: []

@@ -1,0 +1,41 @@
+ECB_EURUSD 25 s
+UST_10Y 58 s
+UST_2Y 92 s
+ECB_YC_10Y 124 s
+ECB_YC_5Y 156 s
+YF_SPX 188 s
+YF_SX5E 220 s
+YF_BTC 246 s
+FRED_DCOILWTICO 279 s
+pw=5 lw=10 g=0.9 m=0.6 dev: FAres 4.91 FAlag 0.45 | spike3 63/180 spike5 151/180 shift 58/180
+pw=5 lw=10 g=0.9 m=0.6 test: FAres 9.24 FAlag 0.99 | spike3 83/180 spike5 165/180 shift 78/180
+pw=5 lw=10 g=1.2 m=0.7 dev: FAres 4.91 FAlag 0.10 | spike3 63/180 spike5 151/180 shift 22/180
+pw=5 lw=10 g=1.2 m=0.7 test: FAres 9.24 FAlag 0.31 | spike3 83/180 spike5 165/180 shift 24/180
+pw=5 lw=20 g=0.8 m=0.6 dev: FAres 4.91 FAlag 0.00 | spike3 63/180 spike5 151/180 shift 4/180
+pw=5 lw=20 g=0.8 m=0.6 test: FAres 9.24 FAlag 0.37 | spike3 83/180 spike5 165/180 shift 3/180
+pw=5 lw=20 g=1.0 m=0.7 dev: FAres 4.91 FAlag 0.00 | spike3 63/180 spike5 151/180 shift 0/180
+pw=5 lw=20 g=1.0 m=0.7 test: FAres 9.24 FAlag 0.18 | spike3 83/180 spike5 165/180 shift 1/180
+pw=6 lw=10 g=0.9 m=0.6 dev: FAres 2.50 FAlag 0.45 | spike3 40/180 spike5 128/180 shift 58/180
+pw=6 lw=10 g=0.9 m=0.6 test: FAres 6.53 FAlag 0.99 | spike3 49/180 spike5 139/180 shift 78/180
+pw=6 lw=10 g=1.2 m=0.7 dev: FAres 2.50 FAlag 0.10 | spike3 40/180 spike5 128/180 shift 22/180
+pw=6 lw=10 g=1.2 m=0.7 test: FAres 6.53 FAlag 0.31 | spike3 49/180 spike5 139/180 shift 24/180
+pw=6 lw=20 g=0.8 m=0.6 dev: FAres 2.50 FAlag 0.00 | spike3 40/180 spike5 128/180 shift 4/180
+pw=6 lw=20 g=0.8 m=0.6 test: FAres 6.53 FAlag 0.37 | spike3 49/180 spike5 139/180 shift 3/180
+pw=6 lw=20 g=1.0 m=0.7 dev: FAres 2.50 FAlag 0.00 | spike3 40/180 spike5 128/180 shift 0/180
+pw=6 lw=20 g=1.0 m=0.7 test: FAres 6.53 FAlag 0.18 | spike3 49/180 spike5 139/180 shift 1/180
+pw=8 lw=10 g=0.9 m=0.6 dev: FAres 0.80 FAlag 0.45 | spike3 5/180 spike5 69/180 shift 58/180
+pw=8 lw=10 g=0.9 m=0.6 test: FAres 2.71 FAlag 0.99 | spike3 13/180 spike5 89/180 shift 78/180
+pw=8 lw=10 g=1.2 m=0.7 dev: FAres 0.80 FAlag 0.10 | spike3 5/180 spike5 69/180 shift 22/180
+pw=8 lw=10 g=1.2 m=0.7 test: FAres 2.71 FAlag 0.31 | spike3 13/180 spike5 89/180 shift 24/180
+pw=8 lw=20 g=0.8 m=0.6 dev: FAres 0.80 FAlag 0.00 | spike3 5/180 spike5 69/180 shift 4/180
+pw=8 lw=20 g=0.8 m=0.6 test: FAres 2.71 FAlag 0.37 | spike3 13/180 spike5 89/180 shift 3/180
+pw=8 lw=20 g=1.0 m=0.7 dev: FAres 0.80 FAlag 0.00 | spike3 5/180 spike5 69/180 shift 0/180
+pw=8 lw=20 g=1.0 m=0.7 test: FAres 2.71 FAlag 0.18 | spike3 13/180 spike5 89/180 shift 1/180
+pw=10 lw=10 g=0.9 m=0.6 dev: FAres 0.25 FAlag 0.45 | spike3 0/180 spike5 31/180 shift 58/180
+pw=10 lw=10 g=0.9 m=0.6 test: FAres 1.60 FAlag 0.99 | spike3 1/180 spike5 53/180 shift 78/180
+pw=10 lw=10 g=1.2 m=0.7 dev: FAres 0.25 FAlag 0.10 | spike3 0/180 spike5 31/180 shift 22/180
+pw=10 lw=10 g=1.2 m=0.7 test: FAres 1.60 FAlag 0.31 | spike3 1/180 spike5 53/180 shift 24/180
+pw=10 lw=20 g=0.8 m=0.6 dev: FAres 0.25 FAlag 0.00 | spike3 0/180 spike5 31/180 shift 4/180
+pw=10 lw=20 g=0.8 m=0.6 test: FAres 1.60 FAlag 0.37 | spike3 1/180 spike5 53/180 shift 3/180
+pw=10 lw=20 g=1.0 m=0.7 dev: FAres 0.25 FAlag 0.00 | spike3 0/180 spike5 31/180 shift 0/180
+pw=10 lw=20 g=1.0 m=0.7 test: FAres 1.60 FAlag 0.18 | spike3 1/180 spike5 53/180 shift 1/180

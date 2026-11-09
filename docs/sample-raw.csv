@@ -1,0 +1,117 @@
+id,series,date,check,severity,detail
+1,ECB_EURUSD,2011-05-05,cross_source,WARN,differs 1.58% from the cross source
+2,ECB_EURUSD,2015-05-13,cross_source,WARN,differs 1.33% from the cross source
+3,ECB_EURUSD,2022-10-21,cross_source,WARN,differs 1.27% from the cross source
+4,FRED_DEXUSEU,2012-08-02,cross_source,WARN,differs 1.60% from the cross source
+5,FRED_DEXUSEU,2015-04-29,cross_source,WARN,differs 1.56% from the cross source
+6,FRED_DEXUSEU,2016-06-03,cross_source,WARN,differs 1.58% from the cross source
+7,FRED_DEXUSEU,2022-09-13,cross_source,WARN,differs 1.75% from the cross source
+8,FRED_DEXUSEU,2022-09-28,cross_source,WARN,differs 1.21% from the cross source
+9,FRED_DEXUSEU,2022-10-21,cross_source,WARN,differs 1.28% from the cross source
+10,YF_EURUSD,2010-05-18,cross_source,WARN,differs 2.00% from the cross source
+11,YF_EURUSD,2011-04-20,cross_source,WARN,differs 1.22% from the cross source
+12,YF_EURUSD,2020-03-19,cross_source,WARN,differs 1.49% from the cross source
+13,FRED_DCOILBRENTEU,2015-04-06,frozen,WARN,3 identical values since 2015-04-01 (threshold 3)
+14,FRED_DGS2,2020-05-01,frozen,WARN,4 identical values since 2020-04-28 (threshold 4)
+15,FRED_DGS3MO,2011-11-16,frozen,WARN,13 identical values since 2011-10-28 (threshold 7)
+16,FRED_DGS3MO,2013-06-21,frozen,WARN,10 identical values since 2013-06-10 (threshold 7)
+17,FRED_DGS3MO,2024-07-22,frozen,WARN,7 identical values since 2024-07-12 (threshold 7)
+18,FRED_DGS3MO,2025-03-28,frozen,WARN,8 identical values since 2025-03-19 (threshold 7)
+19,FRED_DGS5,2020-05-05,frozen,WARN,5 identical values since 2020-04-29 (threshold 4)
+20,UST_2Y,2020-05-01,frozen,WARN,4 identical values since 2020-04-28 (threshold 4)
+21,UST_2Y,2023-07-19,frozen,WARN,4 identical values since 2023-07-14 (threshold 4)
+22,UST_30Y,2015-11-27,frozen,WARN,4 identical values since 2015-11-23 (threshold 4)
+23,UST_3M,2011-09-21,frozen,WARN,9 identical values since 2011-09-09 (threshold 7)
+24,UST_3M,2015-06-26,frozen,WARN,9 identical values since 2015-06-16 (threshold 7)
+25,ECB_EURCHF,2015-06-05,jump,WARN,robust z = -5.6
+26,ECB_EURUSD,2015-04-30,jump,WARN,robust z = +6.0
+27,FRED_DEXUSEU,2025-03-05,jump,WARN,robust z = +6.9
+28,FRED_DGS3MO,2022-09-13,jump,WARN,robust z = +7.4
+29,FRED_VIXCLS,2011-08-04,jump,WARN,robust z = +6.0
+30,FRED_VIXCLS,2020-02-27,jump,WARN,robust z = +5.8
+31,YF_BTC,2019-05-13,jump,WARN,robust z = +8.0
+32,YF_BTC,2019-10-25,jump,WARN,robust z = +5.8
+33,YF_SPX,2018-02-09,jump,WARN,robust z = +5.0
+34,YF_SPX,2018-03-23,jump,WARN,robust z = -6.7
+35,YF_SX5E,2020-05-18,jump,WARN,robust z = +5.8
+36,YF_SX5E,2021-11-26,jump,WARN,robust z = -7.2
+37,ECB_YC_2Y,2015-01-23,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.82) better than the same day (r = -0.63)
+38,FRED_DCOILWTICO,2016-06-01,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.70) better than the same day (r = -0.28)
+39,YF_HSI,2016-08-30,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.80) better than the same day (r = -0.69)
+40,YF_HSI,2016-09-01,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.80) better than the same day (r = -0.47)
+41,YF_HSI,2021-01-13,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.74) better than the same day (r = -0.20)
+42,YF_HSI,2021-01-14,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.79) better than the same day (r = -0.20)
+43,YF_HSI,2021-01-15,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.77) better than the same day (r = -0.23)
+44,YF_N225,2017-10-25,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.60) better than the same day (r = -0.38)
+45,YF_N225,2024-11-19,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.67) better than the same day (r = -0.33)
+46,YF_SPX,2015-12-02,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.75) better than the same day (r = -0.34)
+47,YF_SX5E,2021-03-17,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.74) better than the same day (r = -0.30)
+48,YF_SX5E,2024-12-23,lag_shift,WARN,last 10 moves match the neighbours' previous day (r = 0.75) better than the same day (r = -0.26)
+49,ECB_SV_BETA0,2015-12-24,missing,WARN,business day of the series calendar without a value
+50,ECB_YC_2Y,2015-12-24,missing,WARN,business day of the series calendar without a value
+51,FRED_DCOILBRENTEU,2018-12-31,missing,WARN,business day of the series calendar without a value
+52,FRED_DCOILBRENTEU,2022-12-27,missing,WARN,business day of the series calendar without a value
+53,FRED_DCOILBRENTEU,2025-08-25,missing,WARN,business day of the series calendar without a value
+54,FRED_DCOILBRENTEU,2025-12-26,missing,WARN,business day of the series calendar without a value
+55,FRED_DCOILWTICO,2024-03-29,missing,WARN,business day of the series calendar without a value
+56,FRED_DEXUSUK,2019-02-20,missing,WARN,business day of the series calendar without a value
+57,FRED_VIXCLS,2018-12-05,missing,WARN,business day of the series calendar without a value
+58,YF_SX5E,2012-05-17,missing,WARN,business day of the series calendar without a value
+59,YF_SX5E,2013-05-20,missing,WARN,business day of the series calendar without a value
+60,YF_SX5E,2018-01-02,missing,WARN,business day of the series calendar without a value
+61,ECB_YC_1Y,2022-07-15,peer_residual,WARN,move -7.952 vs -1.408 expected from neighbours (z = -6.5)
+62,ECB_YC_30Y,2015-01-06,peer_residual,WARN,move -14.42 vs -0.6359 expected from neighbours (z = -6.8)
+63,ECB_YC_5Y,2020-03-16,peer_residual,WARN,move +9.849 vs 1.841 expected from neighbours (z = +8.0)
+64,FRED_DCOILBRENTEU,2020-04-02,peer_residual,WARN,move +0.3016 vs 0.1038 expected from neighbours (z = +14.3)
+65,FRED_DCOILWTICO,2020-03-09,peer_residual,WARN,move -0.2814 vs -0.1914 expected from neighbours (z = -7.2)
+66,FRED_DCOILWTICO,2020-03-18,peer_residual,WARN,move -0.2749 vs -0.1568 expected from neighbours (z = -9.2)
+67,FRED_DCOILWTICO,2026-03-18,peer_residual,WARN,move +0.001145 vs 0.07623 expected from neighbours (z = -10.4)
+68,FRED_DCOILWTICO,2026-04-09,peer_residual,WARN,move +0.03525 vs -0.02081 expected from neighbours (z = +7.0)
+69,UST_10Y,2022-07-11,peer_residual,WARN,move -10 vs 7.923 expected from neighbours (z = -7.2)
+70,UST_2Y,2018-05-29,peer_residual,WARN,move -16 vs -4.244 expected from neighbours (z = -7.1)
+71,UST_5Y,2021-02-25,peer_residual,WARN,move +19 vs 6.277 expected from neighbours (z = +8.2)
+72,YF_BTC,2019-05-11,peer_residual,WARN,move +0.1218 vs 0.06127 expected from neighbours (z = +7.7)
+73,ECB_EURCHF,2010-05-10,round_trip,ERROR,move reversed the next day (bad quote corrected)
+74,ECB_EURCHF,2013-05-22,round_trip,ERROR,move reversed the next day (bad quote corrected)
+75,ECB_EURCHF,2015-02-27,round_trip,ERROR,move reversed the next day (bad quote corrected)
+76,ECB_EURGBP,2013-02-25,round_trip,ERROR,move reversed the next day (bad quote corrected)
+77,FRED_DGS3MO,2020-03-09,round_trip,ERROR,move reversed the next day (bad quote corrected)
+78,FRED_VIXCLS,2010-05-07,round_trip,ERROR,move reversed the next day (bad quote corrected)
+79,FRED_VIXCLS,2011-08-08,round_trip,ERROR,move reversed the next day (bad quote corrected)
+80,FRED_VIXCLS,2018-02-05,round_trip,ERROR,move reversed the next day (bad quote corrected)
+81,UST_3M,2022-06-14,round_trip,ERROR,move reversed the next day (bad quote corrected)
+82,YF_BTC,2019-06-26,round_trip,ERROR,move reversed the next day (bad quote corrected)
+83,YF_SPX,2018-02-05,round_trip,ERROR,move reversed the next day (bad quote corrected)
+84,YF_SPX,2020-03-10,round_trip,ERROR,move reversed the next day (bad quote corrected)
+85,FRED_DCOILWTICO,2020-04-20,scale_break,ERROR,ratio to previous value -2.02
+86,FRED_DCOILWTICO,2020-04-21,scale_break,ERROR,ratio to previous value -0.241
+87,FRED_DCOILWTICO,2026-11-05,stale,ERROR,"last value 2026-11-03, due 2026-11-05 (2 business day(s) late)"
+88,FRED_DGS10,2026-11-06,stale,WARN,"last value 2026-11-05, due 2026-11-06 (1 business day(s) late)"
+89,FRED_DGS30,2026-11-06,stale,WARN,"last value 2026-11-05, due 2026-11-06 (1 business day(s) late)"
+90,FRED_DGS3MO,2026-11-06,stale,WARN,"last value 2026-11-05, due 2026-11-06 (1 business day(s) late)"
+91,FRED_DGS5,2026-11-06,stale,WARN,"last value 2026-11-05, due 2026-11-06 (1 business day(s) late)"
+92,FRED_VIXCLS,2026-11-06,stale,WARN,"last value 2026-11-05, due 2026-11-06 (1 business day(s) late)"
+93,UST_10Y,2026-11-09,stale,WARN,"last value 2026-11-06, due 2026-11-09 (1 business day(s) late)"
+94,UST_2Y,2026-11-09,stale,WARN,"last value 2026-11-06, due 2026-11-09 (1 business day(s) late)"
+95,UST_30Y,2026-11-09,stale,WARN,"last value 2026-11-06, due 2026-11-09 (1 business day(s) late)"
+96,UST_5Y,2026-11-09,stale,WARN,"last value 2026-11-06, due 2026-11-09 (1 business day(s) late)"
+97,YF_HSI,2026-11-09,stale,WARN,"last value 2026-11-06, due 2026-11-09 (1 business day(s) late)"
+98,YF_N225,2026-11-09,stale,WARN,"last value 2026-11-06, due 2026-11-09 (1 business day(s) late)"
+99,ECB_YC_10Y,2022-06-23,svensson,ERROR,published 1.4889 vs recomputed 1.4950 (0.62 bp)
+100,ECB_YC_1Y,2022-06-23,svensson,ERROR,published 0.3245 vs recomputed 0.3273 (0.28 bp)
+101,ECB_YC_2Y,2022-06-23,svensson,ERROR,published 0.7829 vs recomputed 0.7726 (1.02 bp)
+102,ECB_YC_30Y,2022-06-23,svensson,ERROR,published 1.8939 vs recomputed 1.8377 (5.61 bp)
+103,ECB_YC_3M,2022-06-23,svensson,ERROR,published -0.4594 vs recomputed -0.4509 (0.85 bp)
+104,ECB_YC_5Y,2022-06-23,svensson,ERROR,published 1.1591 vs recomputed 1.1674 (0.83 bp)
+105,FRED_DCOILBRENTEU,2012-11-12,unexpected,WARN,value on a day the calendar says is closed
+106,FRED_DCOILBRENTEU,2020-01-20,unexpected,WARN,value on a day the calendar says is closed
+107,FRED_DCOILBRENTEU,2022-05-30,unexpected,WARN,value on a day the calendar says is closed
+108,FRED_DCOILBRENTEU,2022-11-24,unexpected,WARN,value on a day the calendar says is closed
+109,FRED_DCOILWTICO,2010-11-11,unexpected,WARN,value on a day the calendar says is closed
+110,FRED_DGS3MO,2015-04-03,unexpected,WARN,value on a day the calendar says is closed
+111,FRED_VIXCLS,2011-10-10,unexpected,WARN,value on a day the calendar says is closed
+112,FRED_VIXCLS,2018-10-08,unexpected,WARN,value on a day the calendar says is closed
+113,FRED_VIXCLS,2022-11-24,unexpected,WARN,value on a day the calendar says is closed
+114,FRED_VIXCLS,2023-02-20,unexpected,WARN,value on a day the calendar says is closed
+115,FRED_VIXCLS,2023-11-10,unexpected,WARN,value on a day the calendar says is closed
+116,FRED_VIXCLS,2026-06-19,unexpected,WARN,value on a day the calendar says is closed

@@ -59,6 +59,22 @@ def upsert(con, series: str, df: pd.DataFrame, now: pd.Timestamp) -> int:
     return len(rows)
 
 
+def export_obs(con, series: dict, path) -> int:
+    """Full observation history (revisions included) of the series whose licence allows redistribution, as one Parquet file.
+    Yahoo data is personal-use only and stays out; it is cheap to re-fetch."""
+    ids = [sid for sid, s in series.items() if s.source != "yahoo"]
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    con.execute("COPY (SELECT * FROM obs WHERE series IN (SELECT unnest(?)) ORDER BY series, date, fetched_at) TO ? (FORMAT PARQUET)", [ids, str(path)])
+    return con.execute("SELECT count(*) FROM read_parquet(?)", [str(path)]).fetchone()[0]
+
+
+def restore_obs(con, path) -> int:
+    """Load an export into an empty store; rows already present are not duplicated."""
+    n = con.execute("SELECT count(*) FROM obs").fetchone()[0]
+    con.execute("INSERT INTO obs SELECT * FROM read_parquet(?) p WHERE NOT EXISTS (SELECT 1 FROM obs o WHERE o.series=p.series AND o.date=p.date AND o.fetched_at=p.fetched_at)", [str(path)])
+    return con.execute("SELECT count(*) FROM obs").fetchone()[0] - n
+
+
 def ingest(con, series: dict, start, end, now=None, only=None, fetchers=FETCHERS, cache=None) -> dict:
     """Fetch every series. A source failure becomes an incident row, never an exception: the quality report must still be produced."""
     now = pd.Timestamp(now) if now is not None else pd.Timestamp.now(tz="UTC").tz_localize(None).floor("s")

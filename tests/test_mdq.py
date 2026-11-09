@@ -110,7 +110,8 @@ def test_cross_source():
     a = walk()
     b = a * 1.0
     b.iloc[10] *= 1.05
-    assert len(qc.check_cross(a, b, S["YF_EURUSD"])) == 1
+    assert len(qc.check_pair(a, b, S["YF_EURUSD"], "cross", "WARN")) == 1
+    assert len(qc.check_pair(a, b, S["YF_EURUSD"], "mirror", "ERROR")) == 1  # 5 % is far above the mirror tolerance too
 
 
 def fake_fetcher(values):

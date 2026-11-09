@@ -1,0 +1,173 @@
+series,period,anomaly,n,caught
+ECB_EURJPY,test,spike 3 sigma,30,3
+ECB_EURJPY,test,spike 5 sigma,30,16
+ECB_EURJPY,test,spike 8 sigma,30,29
+ECB_EURJPY,test,spike 12 sigma,30,30
+ECB_EURJPY,test,spike 20 sigma,30,30
+ECB_EURJPY,test,frozen5,30,30
+ECB_EURJPY,test,frozen10,30,30
+ECB_EURJPY,test,gap,30,30
+ECB_EURJPY,test,x100,30,30
+ECB_EURJPY,test,shift1d,30,2
+ECB_EURJPY,test,holiday,30,30
+ECB_EURJPY,dev,spike 3 sigma,15,0
+ECB_EURJPY,dev,spike 5 sigma,15,3
+ECB_EURJPY,dev,spike 8 sigma,15,15
+ECB_EURJPY,dev,spike 12 sigma,15,15
+ECB_EURJPY,dev,spike 20 sigma,15,15
+ECB_EURJPY,dev,frozen5,15,15
+ECB_EURJPY,dev,frozen10,15,14
+ECB_EURJPY,dev,gap,15,15
+ECB_EURJPY,dev,x100,15,15
+ECB_EURJPY,dev,shift1d,15,0
+ECB_EURJPY,dev,holiday,15,15
+FRED_DCOILWTICO,dev,spike 3 sigma,15,2
+FRED_DCOILWTICO,dev,spike 5 sigma,15,12
+FRED_DCOILWTICO,dev,spike 8 sigma,15,15
+FRED_DCOILWTICO,dev,spike 12 sigma,15,15
+FRED_DCOILWTICO,dev,spike 20 sigma,15,15
+FRED_DCOILWTICO,dev,frozen5,15,15
+FRED_DCOILWTICO,dev,frozen10,15,15
+FRED_DCOILWTICO,dev,gap,15,15
+FRED_DCOILWTICO,dev,x100,15,15
+FRED_DCOILWTICO,dev,shift1d,15,2
+FRED_DCOILWTICO,dev,holiday,15,15
+YF_SPX,test,spike 3 sigma,30,1
+YF_SPX,test,spike 5 sigma,30,20
+YF_SPX,test,spike 8 sigma,30,30
+YF_SPX,test,spike 12 sigma,30,30
+YF_SPX,test,spike 20 sigma,30,30
+YF_SPX,test,frozen5,30,30
+YF_SPX,test,frozen10,30,30
+YF_SPX,test,gap,30,30
+YF_SPX,test,x100,30,30
+YF_SPX,test,shift1d,30,7
+YF_SPX,test,holiday,30,30
+ECB_YC_10Y,dev,spike 3 sigma,15,15
+ECB_YC_10Y,dev,spike 5 sigma,15,15
+ECB_YC_10Y,dev,spike 8 sigma,15,15
+ECB_YC_10Y,dev,spike 12 sigma,15,15
+ECB_YC_10Y,dev,spike 20 sigma,15,15
+ECB_YC_10Y,dev,frozen5,15,15
+ECB_YC_10Y,dev,frozen10,15,15
+ECB_YC_10Y,dev,gap,15,15
+ECB_YC_10Y,dev,shift1d,15,15
+ECB_YC_10Y,dev,holiday,15,15
+YF_BTC,dev,spike 3 sigma,15,4
+YF_BTC,dev,spike 5 sigma,15,8
+YF_BTC,dev,spike 8 sigma,15,14
+YF_BTC,dev,spike 12 sigma,15,14
+YF_BTC,dev,spike 20 sigma,15,15
+YF_BTC,dev,frozen5,15,15
+YF_BTC,dev,frozen10,15,15
+YF_BTC,dev,gap,15,15
+YF_BTC,dev,x100,15,15
+YF_BTC,dev,shift1d,15,2
+YF_BTC,dev,holiday,15,15
+YF_SPX,dev,spike 3 sigma,15,3
+YF_SPX,dev,spike 5 sigma,15,10
+YF_SPX,dev,spike 8 sigma,15,15
+YF_SPX,dev,spike 12 sigma,15,15
+YF_SPX,dev,spike 20 sigma,15,15
+YF_SPX,dev,frozen5,15,15
+YF_SPX,dev,frozen10,15,15
+YF_SPX,dev,gap,15,15
+YF_SPX,dev,x100,15,15
+YF_SPX,dev,shift1d,15,4
+YF_SPX,dev,holiday,15,15
+ECB_EURUSD,dev,spike 3 sigma,15,9
+ECB_EURUSD,dev,spike 5 sigma,15,15
+ECB_EURUSD,dev,spike 8 sigma,15,15
+ECB_EURUSD,dev,spike 12 sigma,15,15
+ECB_EURUSD,dev,spike 20 sigma,15,15
+ECB_EURUSD,dev,frozen5,15,15
+ECB_EURUSD,dev,frozen10,15,15
+ECB_EURUSD,dev,gap,15,15
+ECB_EURUSD,dev,x100,15,15
+ECB_EURUSD,dev,inverted,15,15
+ECB_EURUSD,dev,shift1d,15,2
+ECB_EURUSD,dev,holiday,15,15
+UST_10Y,test,spike 3 sigma,30,30
+UST_10Y,test,spike 5 sigma,30,30
+UST_10Y,test,spike 8 sigma,30,30
+UST_10Y,test,spike 12 sigma,30,30
+UST_10Y,test,spike 20 sigma,30,30
+UST_10Y,test,frozen5,30,30
+UST_10Y,test,frozen10,30,30
+UST_10Y,test,gap,30,30
+UST_10Y,test,shift1d,30,30
+UST_10Y,test,holiday,30,30
+YF_BTC,test,spike 3 sigma,30,1
+YF_BTC,test,spike 5 sigma,30,18
+YF_BTC,test,spike 8 sigma,30,27
+YF_BTC,test,spike 12 sigma,30,28
+YF_BTC,test,spike 20 sigma,30,28
+YF_BTC,test,frozen5,30,30
+YF_BTC,test,frozen10,30,30
+YF_BTC,test,gap,30,30
+YF_BTC,test,x100,30,30
+YF_BTC,test,shift1d,30,1
+YF_BTC,test,holiday,30,30
+FRED_DCOILWTICO,test,spike 3 sigma,30,18
+FRED_DCOILWTICO,test,spike 5 sigma,30,27
+FRED_DCOILWTICO,test,spike 8 sigma,30,29
+FRED_DCOILWTICO,test,spike 12 sigma,30,29
+FRED_DCOILWTICO,test,spike 20 sigma,30,29
+FRED_DCOILWTICO,test,frozen5,30,30
+FRED_DCOILWTICO,test,frozen10,30,30
+FRED_DCOILWTICO,test,gap,30,30
+FRED_DCOILWTICO,test,x100,30,30
+FRED_DCOILWTICO,test,shift1d,30,18
+FRED_DCOILWTICO,test,holiday,30,30
+UST_2Y,dev,spike 3 sigma,15,15
+UST_2Y,dev,spike 5 sigma,15,15
+UST_2Y,dev,spike 8 sigma,15,15
+UST_2Y,dev,spike 12 sigma,15,15
+UST_2Y,dev,spike 20 sigma,15,15
+UST_2Y,dev,frozen5,15,15
+UST_2Y,dev,frozen10,15,15
+UST_2Y,dev,gap,15,15
+UST_2Y,dev,shift1d,15,15
+UST_2Y,dev,holiday,15,15
+UST_10Y,dev,spike 3 sigma,15,15
+UST_10Y,dev,spike 5 sigma,15,15
+UST_10Y,dev,spike 8 sigma,15,15
+UST_10Y,dev,spike 12 sigma,15,15
+UST_10Y,dev,spike 20 sigma,15,15
+UST_10Y,dev,frozen5,15,15
+UST_10Y,dev,frozen10,15,15
+UST_10Y,dev,gap,15,15
+UST_10Y,dev,shift1d,15,15
+UST_10Y,dev,holiday,15,15
+ECB_EURUSD,test,spike 3 sigma,30,4
+ECB_EURUSD,test,spike 5 sigma,30,29
+ECB_EURUSD,test,spike 8 sigma,30,30
+ECB_EURUSD,test,spike 12 sigma,30,30
+ECB_EURUSD,test,spike 20 sigma,30,30
+ECB_EURUSD,test,frozen5,30,30
+ECB_EURUSD,test,frozen10,30,30
+ECB_EURUSD,test,gap,30,30
+ECB_EURUSD,test,x100,30,30
+ECB_EURUSD,test,inverted,30,29
+ECB_EURUSD,test,shift1d,30,6
+ECB_EURUSD,test,holiday,30,30
+UST_2Y,test,spike 3 sigma,30,30
+UST_2Y,test,spike 5 sigma,30,30
+UST_2Y,test,spike 8 sigma,30,30
+UST_2Y,test,spike 12 sigma,30,30
+UST_2Y,test,spike 20 sigma,30,30
+UST_2Y,test,frozen5,30,30
+UST_2Y,test,frozen10,30,30
+UST_2Y,test,gap,30,30
+UST_2Y,test,shift1d,30,30
+UST_2Y,test,holiday,30,30
+ECB_YC_10Y,test,spike 3 sigma,30,30
+ECB_YC_10Y,test,spike 5 sigma,30,30
+ECB_YC_10Y,test,spike 8 sigma,30,30
+ECB_YC_10Y,test,spike 12 sigma,30,30
+ECB_YC_10Y,test,spike 20 sigma,30,30
+ECB_YC_10Y,test,frozen5,30,30
+ECB_YC_10Y,test,frozen10,30,30
+ECB_YC_10Y,test,gap,30,30
+ECB_YC_10Y,test,shift1d,30,30
+ECB_YC_10Y,test,holiday,30,30

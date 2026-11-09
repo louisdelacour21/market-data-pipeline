@@ -3,31 +3,44 @@
 # lag: business days between the date of a value and its publication. step: quoting increment (floor of the jump score).
 # bounds: hard limits. license: drives what may be published.
 series:
-  ECB_EURUSD: {source: ecb, code: "EXR/D.USD.EUR.SP00.A", kind: price, unit: "USD per EUR", calendar: TARGET, lag: 0, step: 0.0001, bounds: [0.5, 2.0], license: "free, cite ECB"}
+  ECB_EURUSD: {source: ecb, code: "EXR/D.USD.EUR.SP00.A", kind: price, unit: "USD per EUR", calendar: TARGET, lag: 0, step: 0.0001, bounds: [0.5, 2.0], license: "free, cite ECB", cross: FRED_DEXUSEU, peers: [YF_EURUSD]}
   ECB_EURJPY: {source: ecb, code: "EXR/D.JPY.EUR.SP00.A", kind: price, unit: "JPY per EUR", calendar: TARGET, lag: 0, step: 0.01, bounds: [60, 250], license: "free, cite ECB"}
   ECB_EURSGD: {source: ecb, code: "EXR/D.SGD.EUR.SP00.A", kind: price, unit: "SGD per EUR", calendar: TARGET, lag: 0, step: 0.0001, bounds: [0.8, 3.0], license: "free, cite ECB"}
   ECB_DFR: {source: ecb, code: "FM/D.U2.EUR.4F.KR.DFR.LEV", kind: rate, unit: "%", calendar: ALLDAYS, lag: 0, step: 0.01, bounds: [-2, 25], frozen_exempt: true, license: "free, cite ECB"}
-  ECB_YC_3M: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB"}
-  ECB_YC_1Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB"}
-  ECB_YC_2Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB"}
-  ECB_YC_5Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB"}
-  ECB_YC_10Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB"}
-  ECB_YC_30Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB"}
+  ECB_YC_3M: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB", peers: [ECB_YC_1Y, ECB_YC_2Y, ECB_YC_5Y, ECB_YC_10Y, ECB_YC_30Y]}
+  ECB_YC_1Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB", peers: [ECB_YC_3M, ECB_YC_2Y, ECB_YC_5Y, ECB_YC_10Y, ECB_YC_30Y]}
+  ECB_YC_2Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB", peers: [ECB_YC_3M, ECB_YC_1Y, ECB_YC_5Y, ECB_YC_10Y, ECB_YC_30Y]}
+  ECB_YC_5Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB", peers: [ECB_YC_3M, ECB_YC_1Y, ECB_YC_2Y, ECB_YC_10Y, ECB_YC_30Y]}
+  ECB_YC_10Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB", peers: [ECB_YC_3M, ECB_YC_1Y, ECB_YC_2Y, ECB_YC_5Y, ECB_YC_30Y]}
+  ECB_YC_30Y: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y", kind: rate, unit: "%", calendar: TARGET, lag: 1, step: 0.01, bounds: [-2, 25], license: "free, cite ECB", peers: [ECB_YC_3M, ECB_YC_1Y, ECB_YC_2Y, ECB_YC_5Y, ECB_YC_10Y]}
   ECB_SV_BETA0: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.BETA0", kind: param, unit: "%", calendar: TARGET, lag: 1, step: 0.0001, license: "free, cite ECB"}
   ECB_SV_BETA1: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.BETA1", kind: param, unit: "%", calendar: TARGET, lag: 1, step: 0.0001, license: "free, cite ECB"}
   ECB_SV_BETA2: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.BETA2", kind: param, unit: "%", calendar: TARGET, lag: 1, step: 0.0001, license: "free, cite ECB"}
   ECB_SV_BETA3: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.BETA3", kind: param, unit: "%", calendar: TARGET, lag: 1, step: 0.0001, license: "free, cite ECB"}
   ECB_SV_TAU1: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.TAU1", kind: param, unit: "years", calendar: TARGET, lag: 1, step: 0.0001, license: "free, cite ECB"}
   ECB_SV_TAU2: {source: ecb, code: "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.TAU2", kind: param, unit: "years", calendar: TARGET, lag: 1, step: 0.0001, license: "free, cite ECB"}
-  UST_3M: {source: treasury, code: "3 Mo", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain"}
-  UST_2Y: {source: treasury, code: "2 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain"}
-  UST_5Y: {source: treasury, code: "5 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain"}
-  UST_10Y: {source: treasury, code: "10 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain"}
-  UST_30Y: {source: treasury, code: "30 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain"}
+  UST_3M: {source: treasury, code: "3 Mo", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain", peers: [UST_2Y, UST_5Y, UST_10Y, UST_30Y], mirror: FRED_DGS3MO}
+  UST_2Y: {source: treasury, code: "2 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain", peers: [UST_3M, UST_5Y, UST_10Y, UST_30Y], mirror: FRED_DGS2}
+  UST_5Y: {source: treasury, code: "5 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain", peers: [UST_3M, UST_2Y, UST_10Y, UST_30Y], mirror: FRED_DGS5}
+  UST_10Y: {source: treasury, code: "10 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain", peers: [UST_3M, UST_2Y, UST_5Y, UST_30Y], mirror: FRED_DGS10}
+  UST_30Y: {source: treasury, code: "30 Yr", kind: rate, unit: "%", calendar: SIFMAUS, lag: 0, step: 0.01, bounds: [-2, 25], license: "public domain", peers: [UST_3M, UST_2Y, UST_5Y, UST_10Y], mirror: FRED_DGS30}
   YF_EURUSD: {source: yahoo, code: "EURUSD=X", kind: price, unit: "USD per EUR", calendar: WEEKDAY, lag: 0, step: 0.0001, bounds: [0.5, 2.0], cross: ECB_EURUSD, license: "personal use only, not redistributed"}
-  YF_SX5E: {source: yahoo, code: "^STOXX50E", kind: price, unit: "index points", calendar: EUREX, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed"}
-  YF_SPX: {source: yahoo, code: "^GSPC", kind: price, unit: "index points", calendar: XNYS, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed"}
-  YF_N225: {source: yahoo, code: "^N225", kind: price, unit: "index points", calendar: XTKS, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed"}
-  YF_HSI: {source: yahoo, code: "^HSI", kind: price, unit: "index points", calendar: XHKG, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed"}
-  YF_BTC: {source: yahoo, code: "BTC-USD", kind: price, unit: "USD", calendar: ALLDAYS, lag: 0, step: 0.01, bounds: [0, 10000000], license: "personal use only, not redistributed"}
-  YF_ETH: {source: yahoo, code: "ETH-USD", kind: price, unit: "USD", calendar: ALLDAYS, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed"}
+  YF_SX5E: {source: yahoo, code: "^STOXX50E", kind: price, unit: "index points", calendar: EUREX, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed", peers: [YF_SPX]}
+  YF_SPX: {source: yahoo, code: "^GSPC", kind: price, unit: "index points", calendar: XNYS, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed", peers: [YF_SX5E]}
+  YF_N225: {source: yahoo, code: "^N225", kind: price, unit: "index points", calendar: XTKS, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed", peers: [YF_HSI]}
+  YF_HSI: {source: yahoo, code: "^HSI", kind: price, unit: "index points", calendar: XHKG, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed", peers: [YF_N225]}
+  YF_BTC: {source: yahoo, code: "BTC-USD", kind: price, unit: "USD", calendar: ALLDAYS, lag: 0, step: 0.01, bounds: [0, 10000000], license: "personal use only, not redistributed", peers: [YF_ETH]}
+  YF_ETH: {source: yahoo, code: "ETH-USD", kind: price, unit: "USD", calendar: ALLDAYS, lag: 0, step: 0.01, bounds: [0, 1000000], license: "personal use only, not redistributed", peers: [YF_BTC]}
+  ECB_EURCHF: {source: ecb, code: "EXR/D.CHF.EUR.SP00.A", kind: price, unit: "CHF per EUR", calendar: TARGET, lag: 0, step: 0.0001, bounds: [0.5, 2.0], peers: [FRED_DEXSZUS], license: "free, cite ECB"}
+  ECB_EURGBP: {source: ecb, code: "EXR/D.GBP.EUR.SP00.A", kind: price, unit: "GBP per EUR", calendar: TARGET, lag: 0, step: 0.00001, bounds: [0.3, 1.5], peers: [FRED_DEXUSUK], license: "free, cite ECB"}
+  FRED_DEXUSEU: {source: fred, code: "DEXUSEU", kind: price, unit: "USD per EUR", calendar: USFED, lag: 6, step: 0.0001, bounds: [0.5, 2.0], cross: ECB_EURUSD, license: "public domain (Federal Reserve H.10)"}
+  FRED_DEXSZUS: {source: fred, code: "DEXSZUS", kind: price, unit: "CHF per USD", calendar: USFED, lag: 6, step: 0.0001, bounds: [0.5, 2.0], peers: [ECB_EURCHF], license: "public domain (Federal Reserve H.10)"}
+  FRED_DEXUSUK: {source: fred, code: "DEXUSUK", kind: price, unit: "USD per GBP", calendar: USFED, lag: 6, step: 0.0001, bounds: [0.5, 3.0], peers: [ECB_EURGBP], license: "public domain (Federal Reserve H.10)"}
+  FRED_VIXCLS: {source: fred, code: "VIXCLS", kind: price, unit: "index points", calendar: USFED, lag: 1, step: 0.01, bounds: [5, 100], license: "CBOE data via FRED, personal use only, not redistributed"}
+  FRED_DCOILWTICO: {source: fred, code: "DCOILWTICO", kind: price, unit: "USD per barrel", calendar: USFED, lag: 2, step: 0.01, bounds: [-100, 300], peers: [FRED_DCOILBRENTEU], license: "public domain (U.S. EIA)"}
+  FRED_DCOILBRENTEU: {source: fred, code: "DCOILBRENTEU", kind: price, unit: "USD per barrel", calendar: USFED, lag: 2, step: 0.01, bounds: [0, 300], peers: [FRED_DCOILWTICO], license: "public domain (U.S. EIA)"}
+  FRED_DGS3MO: {source: fred, code: "DGS3MO", kind: rate, unit: "%", calendar: SIFMAUS, lag: 1, step: 0.01, bounds: [-2, 25], mirror: UST_3M, license: "public domain (Federal Reserve H.15)"}
+  FRED_DGS2: {source: fred, code: "DGS2", kind: rate, unit: "%", calendar: SIFMAUS, lag: 1, step: 0.01, bounds: [-2, 25], mirror: UST_2Y, license: "public domain (Federal Reserve H.15)"}
+  FRED_DGS5: {source: fred, code: "DGS5", kind: rate, unit: "%", calendar: SIFMAUS, lag: 1, step: 0.01, bounds: [-2, 25], mirror: UST_5Y, license: "public domain (Federal Reserve H.15)"}
+  FRED_DGS10: {source: fred, code: "DGS10", kind: rate, unit: "%", calendar: SIFMAUS, lag: 1, step: 0.01, bounds: [-2, 25], mirror: UST_10Y, license: "public domain (Federal Reserve H.15)"}
+  FRED_DGS30: {source: fred, code: "DGS30", kind: rate, unit: "%", calendar: SIFMAUS, lag: 1, step: 0.01, bounds: [-2, 25], mirror: UST_30Y, license: "public domain (Federal Reserve H.15)"}

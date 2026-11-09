@@ -12,6 +12,9 @@ def _days(cal: str, start: str, end: str) -> tuple:
     if cal == "TARGET":
         hol = set(holidays.financial_holidays("ECB", years=range(s.year, e.year + 1)))
         return tuple(x for x in pd.bdate_range(s, e) if x.date() not in hol)
+    if cal == "USFED":  # Fed H.10 and EIA publish on weekdays that are not U.S. federal holidays
+        hol = set(holidays.US(years=range(s.year, e.year + 1)))
+        return tuple(x for x in pd.bdate_range(s, e) if x.date() not in hol)
     if cal == "WEEKDAY":
         return tuple(pd.bdate_range(s, e))
     if cal == "ALLDAYS":

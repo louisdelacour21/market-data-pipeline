@@ -17,6 +17,8 @@ from .catalog import Series
 ECB = "https://data-api.ecb.europa.eu/service/data/{code}?startPeriod={start}&endPeriod={end}&format=csvdata"
 UST = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{year}/all"
        "?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv")
+FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={code}&cosd={start}&coed={end}"
+ALFRED = "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id={code}&vintage_date={vintage}&cosd={start}&coed={end}"
 
 
 class SourceError(Exception):
@@ -58,6 +60,28 @@ def fetch_ecb(s: Series, start, end, get=http_get) -> Fetch:
     return Fetch(url, raw, _frame(t.TIME_PERIOD, t.OBS_VALUE))
 
 
+def fetch_fred(s: Series, start, end, get=http_get) -> Fetch:
+    """FRED's public CSV endpoint needs no key. A '.' marks a missing day and is dropped by the numeric coercion."""
+    url = FRED.format(code=s.code, start=pd.Timestamp(start).date(), end=pd.Timestamp(end).date())
+    raw = get(url)
+    if not raw.strip():
+        return Fetch(url, raw, _frame([], []))
+    t = pd.read_csv(io.BytesIO(raw))
+    if s.code not in t.columns:
+        raise SourceError(f"column {s.code!r} missing in FRED file")
+    return Fetch(url, raw, _frame(t["observation_date"], t[s.code]))
+
+
+def fetch_vintage(code: str, vintage, start, end, get=http_get) -> pd.DataFrame:
+    """The series as FRED's archive (ALFRED) knew it on `vintage`: the point-in-time view."""
+    url = ALFRED.format(code=code, vintage=pd.Timestamp(vintage).date(), start=pd.Timestamp(start).date(), end=pd.Timestamp(end).date())
+    raw = get(url)
+    if not raw.strip():
+        return _frame([], [])
+    t = pd.read_csv(io.BytesIO(raw))
+    return _frame(t["observation_date"], t.iloc[:, 1])
+
+
 def fetch_treasury(s: Series, start, end, get=_cached_get) -> Fetch:
     """One CSV per year holds every maturity; the FRED-style '.' or an empty cell for a holiday is dropped."""
     frames, raws, urls = [], [], []
@@ -89,4 +113,4 @@ def fetch_yahoo(s: Series, start, end, download=yf_download) -> Fetch:
     return Fetch(f"yahoo:{s.code}", raw, _frame(d.index, d["Close"]))
 
 
-FETCHERS = {"ecb": fetch_ecb, "treasury": fetch_treasury, "yahoo": fetch_yahoo}
+FETCHERS = {"ecb": fetch_ecb, "treasury": fetch_treasury, "yahoo": fetch_yahoo, "fred": fetch_fred}
