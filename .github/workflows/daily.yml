@@ -3,6 +3,7 @@ name: daily
 on:
   schedule: [{cron: "37 23 * * *"}, {cron: "47 4 * * *"}]
   workflow_dispatch:
+    inputs: {refill_from: {description: "Also re-ingest every series from this date (blank = no)", default: ""}}
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: daily, cancel-in-progress: false}
 jobs:
@@ -28,8 +29,10 @@ jobs:
         with: {ref: data, path: durable}
         continue-on-error: true
       - name: Rebuild after an eviction, else first backfill
+        env: {REFILL_FROM: "${{ inputs.refill_from }}"}
         run: |
           test -f data/mdq.duckdb || { test -f durable/obs.parquet && mdq restore --file durable/obs.parquet; mdq backfill --start 2010-01-01; }
+          if [ -n "$REFILL_FROM" ]; then mdq backfill --start "$REFILL_FROM"; fi
       - run: mdq daily
         id: daily
         env: {MDQ_NTFY_TOPIC: "${{ secrets.MDQ_NTFY_TOPIC }}"}
