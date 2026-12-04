@@ -34,7 +34,9 @@ class Fetch:
 
 @retry(retry=retry_if_exception_type((httpx.TransportError, SourceError)), stop=stop_after_attempt(4), wait=wait_exponential(min=2, max=30), reraise=True)
 def http_get(url: str) -> bytes:
-    r = httpx.get(url, timeout=60, follow_redirects=True, headers={"User-Agent": "mdq/0.1 (market data quality pipeline)"})
+    # FRED's edge stalls custom User-Agents from cloud IPs (GitHub runners time out); httpx's default passes
+    ua = {} if "stlouisfed.org" in url else {"User-Agent": "mdq/0.1 (market data quality pipeline)"}
+    r = httpx.get(url, timeout=60, follow_redirects=True, headers=ua)
     if r.status_code == 429 or r.status_code >= 500:
         raise SourceError(f"HTTP {r.status_code} for {url}")
     if r.status_code == 404:
