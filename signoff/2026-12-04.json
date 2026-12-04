@@ -1,87 +1,14 @@
 {
   "date": "2026-12-04",
-  "status": "BLOCKED",
+  "status": "WITH RESERVATIONS",
   "series": 41,
   "window_days": 7,
-  "errors": 11,
-  "warnings": 11,
+  "errors": 0,
+  "warnings": 19,
   "info": 0,
   "overridden": 0,
-  "blocking": [
-    {
-      "series": "FRED_DEXUSEU",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DEXSZUS",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DEXUSUK",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_VIXCLS",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DCOILWTICO",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DCOILBRENTEU",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DGS3MO",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DGS2",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DGS5",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DGS10",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    },
-    {
-      "series": "FRED_DGS30",
-      "date": "None",
-      "check": "no_data",
-      "detail": "series is empty"
-    }
-  ],
+  "blocking": [],
   "reservations": [
-    {
-      "series": "ECB_EURUSD",
-      "date": "2026-11-27",
-      "check": "lag_shift",
-      "detail": "last 10 moves match the neighbours' previous day (r = 0.64) better than the same day (r = -0.29)"
-    },
     {
       "series": "UST_3M",
       "date": "2026-12-04",
@@ -132,15 +59,69 @@
     },
     {
       "series": "YF_BTC",
+      "date": "2026-12-04",
+      "check": "jump",
+      "detail": "robust z = -6.0"
+    },
+    {
+      "series": "YF_BTC",
       "date": "2026-12-03",
       "check": "peer_residual",
       "detail": "move -0.1095 vs -0.0137 expected from neighbours (z = -14.0)"
+    },
+    {
+      "series": "YF_BTC",
+      "date": "2026-12-04",
+      "check": "peer_residual",
+      "detail": "move -0.09196 vs -0.03446 expected from neighbours (z = -8.2)"
     },
     {
       "series": "YF_ETH",
       "date": "2026-12-03",
       "check": "peer_residual",
       "detail": "move -0.02092 vs -0.1366 expected from neighbours (z = +11.8)"
+    },
+    {
+      "series": "FRED_DCOILWTICO",
+      "date": "2026-12-02",
+      "check": "stale",
+      "detail": "last value 2026-12-01, due 2026-12-02 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DCOILBRENTEU",
+      "date": "2026-12-02",
+      "check": "stale",
+      "detail": "last value 2026-12-01, due 2026-12-02 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS3MO",
+      "date": "2026-12-03",
+      "check": "stale",
+      "detail": "last value 2026-12-02, due 2026-12-03 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS2",
+      "date": "2026-12-03",
+      "check": "stale",
+      "detail": "last value 2026-12-02, due 2026-12-03 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS5",
+      "date": "2026-12-03",
+      "check": "stale",
+      "detail": "last value 2026-12-02, due 2026-12-03 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS10",
+      "date": "2026-12-03",
+      "check": "stale",
+      "detail": "last value 2026-12-02, due 2026-12-03 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS30",
+      "date": "2026-12-03",
+      "check": "stale",
+      "detail": "last value 2026-12-02, due 2026-12-03 (1 business day(s) late)"
     }
   ]
 }
