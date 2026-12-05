@@ -4,8 +4,8 @@
   "series": 41,
   "window_days": 7,
   "errors": 0,
-  "warnings": 11,
-  "info": 2,
+  "warnings": 10,
+  "info": 3,
   "overridden": 0,
   "blocking": [],
   "reservations": [
@@ -42,12 +42,6 @@
     {
       "series": "YF_BTC",
       "date": "2026-12-03",
-      "check": "jump",
-      "detail": "robust z = -7.2"
-    },
-    {
-      "series": "YF_BTC",
-      "date": "2026-12-03",
       "check": "peer_residual",
       "detail": "move -0.1095 vs -0.0137 expected from neighbours (z = -14.0)"
     },
@@ -55,7 +49,7 @@
       "series": "YF_BTC",
       "date": "2026-12-04",
       "check": "peer_residual",
-      "detail": "move -0.09196 vs -0.03446 expected from neighbours (z = -8.2)"
+      "detail": "move -0.1512 vs -0.08751 expected from neighbours (z = -9.1)"
     },
     {
       "series": "YF_ETH",
