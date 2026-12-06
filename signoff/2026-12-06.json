@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "status": "WITH RESERVATIONS",
+  "series": 41,
+  "window_days": 7,
+  "errors": 0,
+  "warnings": 10,
+  "info": 3,
+  "overridden": 0,
+  "blocking": [],
+  "reservations": [
+    {
+      "series": "UST_3M",
+      "date": "2026-12-04",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-04 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_2Y",
+      "date": "2026-12-04",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-04 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_5Y",
+      "date": "2026-12-04",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-04 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_10Y",
+      "date": "2026-12-04",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-04 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_30Y",
+      "date": "2026-12-04",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-04 (1 business day(s) late)"
+    },
+    {
+      "series": "YF_BTC",
+      "date": "2026-12-03",
+      "check": "peer_residual",
+      "detail": "move -0.1095 vs -0.0137 expected from neighbours (z = -14.0)"
+    },
+    {
+      "series": "YF_BTC",
+      "date": "2026-12-04",
+      "check": "peer_residual",
+      "detail": "move -0.1512 vs -0.08751 expected from neighbours (z = -9.1)"
+    },
+    {
+      "series": "YF_ETH",
+      "date": "2026-12-03",
+      "check": "peer_residual",
+      "detail": "move -0.02092 vs -0.1366 expected from neighbours (z = +11.8)"
+    },
+    {
+      "series": "FRED_DCOILWTICO",
+      "date": "2026-12-02",
+      "check": "stale",
+      "detail": "last value 2026-12-01, due 2026-12-02 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DCOILBRENTEU",
+      "date": "2026-12-02",
+      "check": "stale",
+      "detail": "last value 2026-12-01, due 2026-12-02 (1 business day(s) late)"
+    }
+  ]
+}
