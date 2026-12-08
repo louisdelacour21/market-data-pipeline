@@ -3,13 +3,37 @@
   "status": "BLOCKED",
   "series": 41,
   "window_days": 7,
-  "errors": 3,
-  "warnings": 31,
+  "errors": 7,
+  "warnings": 15,
   "info": 3,
   "overridden": 0,
   "blocking": [
     {
-      "series": "ECB_YC_2Y",
+      "series": "ECB_EURUSD",
+      "date": "2026-12-08",
+      "check": "stale",
+      "detail": "last value 2026-12-04, due 2026-12-08 (2 business day(s) late)"
+    },
+    {
+      "series": "ECB_YC_5Y",
+      "date": "2026-12-07",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-07 (2 business day(s) late)"
+    },
+    {
+      "series": "ECB_YC_10Y",
+      "date": "2026-12-07",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-07 (2 business day(s) late)"
+    },
+    {
+      "series": "ECB_SV_BETA3",
+      "date": "2026-12-07",
+      "check": "stale",
+      "detail": "last value 2026-12-03, due 2026-12-07 (2 business day(s) late)"
+    },
+    {
+      "series": "ECB_SV_TAU1",
       "date": "2026-12-07",
       "check": "stale",
       "detail": "last value 2026-12-03, due 2026-12-07 (2 business day(s) late)"
@@ -28,90 +52,6 @@
     }
   ],
   "reservations": [
-    {
-      "series": "ECB_EURUSD",
-      "date": "2026-12-08",
-      "check": "stale",
-      "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_EURJPY",
-      "date": "2026-12-08",
-      "check": "stale",
-      "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_EURSGD",
-      "date": "2026-12-08",
-      "check": "stale",
-      "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_3M",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_1Y",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_5Y",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_10Y",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_30Y",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA0",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA1",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA2",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA3",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_TAU1",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_TAU2",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
-    },
     {
       "series": "UST_3M",
       "date": "2026-12-08",
@@ -143,7 +83,13 @@
       "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
     },
     {
-      "series": "YF_SPX",
+      "series": "YF_N225",
+      "date": "2026-12-08",
+      "check": "stale",
+      "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
+    },
+    {
+      "series": "YF_HSI",
       "date": "2026-12-08",
       "check": "stale",
       "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
@@ -165,24 +111,6 @@
       "date": "2026-12-03",
       "check": "peer_residual",
       "detail": "move -0.02092 vs -0.1366 expected from neighbours (z = +11.8)"
-    },
-    {
-      "series": "ECB_EURCHF",
-      "date": "2026-12-08",
-      "check": "stale",
-      "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_EURGBP",
-      "date": "2026-12-08",
-      "check": "stale",
-      "detail": "last value 2026-12-07, due 2026-12-08 (1 business day(s) late)"
-    },
-    {
-      "series": "FRED_VIXCLS",
-      "date": "2026-12-07",
-      "check": "stale",
-      "detail": "last value 2026-12-04, due 2026-12-07 (1 business day(s) late)"
     },
     {
       "series": "FRED_DGS3MO",
