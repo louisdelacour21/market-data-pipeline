@@ -4,29 +4,11 @@
   "series": 41,
   "window_days": 7,
   "errors": 0,
-  "warnings": 20,
+  "warnings": 13,
   "info": 3,
   "overridden": 0,
   "blocking": [],
   "reservations": [
-    {
-      "series": "ECB_EURUSD",
-      "date": "2026-12-10",
-      "check": "stale",
-      "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_EURJPY",
-      "date": "2026-12-10",
-      "check": "stale",
-      "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_EURSGD",
-      "date": "2026-12-10",
-      "check": "stale",
-      "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
-    },
     {
       "series": "UST_3M",
       "date": "2026-12-10",
@@ -58,12 +40,6 @@
       "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
     },
     {
-      "series": "YF_SPX",
-      "date": "2026-12-10",
-      "check": "stale",
-      "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
-    },
-    {
       "series": "YF_BTC",
       "date": "2026-12-03",
       "check": "peer_residual",
@@ -80,24 +56,6 @@
       "date": "2026-12-03",
       "check": "peer_residual",
       "detail": "move -0.02092 vs -0.1366 expected from neighbours (z = +11.8)"
-    },
-    {
-      "series": "ECB_EURCHF",
-      "date": "2026-12-10",
-      "check": "stale",
-      "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_EURGBP",
-      "date": "2026-12-10",
-      "check": "stale",
-      "detail": "last value 2026-12-09, due 2026-12-10 (1 business day(s) late)"
-    },
-    {
-      "series": "FRED_VIXCLS",
-      "date": "2026-12-09",
-      "check": "stale",
-      "detail": "last value 2026-12-08, due 2026-12-09 (1 business day(s) late)"
     },
     {
       "series": "FRED_DGS3MO",
