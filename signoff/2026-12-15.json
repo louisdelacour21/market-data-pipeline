@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-15",
+  "status": "BLOCKED",
+  "series": 41,
+  "window_days": 7,
+  "errors": 2,
+  "warnings": 13,
+  "info": 0,
+  "overridden": 0,
+  "blocking": [
+    {
+      "series": "FRED_DCOILWTICO",
+      "date": "2026-12-11",
+      "check": "stale",
+      "detail": "last value 2026-12-08, due 2026-12-11 (3 business day(s) late)"
+    },
+    {
+      "series": "FRED_DCOILBRENTEU",
+      "date": "2026-12-11",
+      "check": "stale",
+      "detail": "last value 2026-12-08, due 2026-12-11 (3 business day(s) late)"
+    }
+  ],
+  "reservations": [
+    {
+      "series": "UST_3M",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_2Y",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_5Y",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_10Y",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "UST_30Y",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "YF_N225",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "YF_HSI",
+      "date": "2026-12-15",
+      "check": "stale",
+      "detail": "last value 2026-12-14, due 2026-12-15 (1 business day(s) late)"
+    },
+    {
+      "series": "YF_BTC",
+      "date": "2026-12-10",
+      "check": "peer_residual",
+      "detail": "move -0.07287 vs -0.02968 expected from neighbours (z = -6.0)"
+    },
+    {
+      "series": "FRED_DGS3MO",
+      "date": "2026-12-14",
+      "check": "stale",
+      "detail": "last value 2026-12-11, due 2026-12-14 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS2",
+      "date": "2026-12-14",
+      "check": "stale",
+      "detail": "last value 2026-12-11, due 2026-12-14 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS5",
+      "date": "2026-12-14",
+      "check": "stale",
+      "detail": "last value 2026-12-11, due 2026-12-14 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS10",
+      "date": "2026-12-14",
+      "check": "stale",
+      "detail": "last value 2026-12-11, due 2026-12-14 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS30",
+      "date": "2026-12-14",
+      "check": "stale",
+      "detail": "last value 2026-12-11, due 2026-12-14 (1 business day(s) late)"
+    }
+  ]
+}
