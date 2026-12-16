@@ -3,19 +3,13 @@
   "status": "BLOCKED",
   "series": 41,
   "window_days": 7,
-  "errors": 4,
-  "warnings": 33,
+  "errors": 3,
+  "warnings": 32,
   "info": 0,
   "overridden": 0,
   "blocking": [
     {
-      "series": "YF_SX5E",
-      "date": "2026-12-16",
-      "check": "stale",
-      "detail": "last value 2026-12-14, due 2026-12-16 (2 business day(s) late)"
-    },
-    {
-      "series": "YF_HSI",
+      "series": "YF_SPX",
       "date": "2026-12-16",
       "check": "stale",
       "detail": "last value 2026-12-14, due 2026-12-16 (2 business day(s) late)"
@@ -155,10 +149,10 @@
       "detail": "last value 2026-12-15, due 2026-12-16 (1 business day(s) late)"
     },
     {
-      "series": "YF_SPX",
-      "date": "2026-12-16",
-      "check": "stale",
-      "detail": "last value 2026-12-15, due 2026-12-16 (1 business day(s) late)"
+      "series": "YF_SX5E",
+      "date": "2026-12-15",
+      "check": "missing",
+      "detail": "business day of the series calendar without a value"
     },
     {
       "series": "YF_N225",
@@ -167,7 +161,7 @@
       "detail": "business day of the series calendar without a value"
     },
     {
-      "series": "YF_BTC",
+      "series": "YF_HSI",
       "date": "2026-12-15",
       "check": "missing",
       "detail": "business day of the series calendar without a value"
@@ -177,12 +171,6 @@
       "date": "2026-12-10",
       "check": "peer_residual",
       "detail": "move -0.07287 vs -0.02968 expected from neighbours (z = -6.0)"
-    },
-    {
-      "series": "YF_ETH",
-      "date": "2026-12-15",
-      "check": "missing",
-      "detail": "business day of the series calendar without a value"
     },
     {
       "series": "ECB_EURCHF",
