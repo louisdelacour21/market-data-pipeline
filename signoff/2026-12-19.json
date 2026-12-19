@@ -4,11 +4,17 @@
   "series": 41,
   "window_days": 7,
   "errors": 0,
-  "warnings": 8,
+  "warnings": 9,
   "info": 0,
   "overridden": 0,
   "blocking": [],
   "reservations": [
+    {
+      "series": "YF_EURUSD",
+      "date": "2026-12-19",
+      "check": "unexpected",
+      "detail": "value on a day the calendar says is closed"
+    },
     {
       "series": "FRED_VIXCLS",
       "date": "2026-12-17",
