@@ -4,7 +4,7 @@
   "series": 41,
   "window_days": 7,
   "errors": 8,
-  "warnings": 25,
+  "warnings": 19,
   "info": 0,
   "overridden": 0,
   "blocking": [
@@ -77,12 +77,6 @@
       "detail": "last value 2026-12-18, due 2026-12-21 (1 business day(s) late)"
     },
     {
-      "series": "ECB_YC_3M",
-      "date": "2026-12-18",
-      "check": "stale",
-      "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
-    },
-    {
       "series": "ECB_YC_1Y",
       "date": "2026-12-18",
       "check": "stale",
@@ -107,12 +101,6 @@
       "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
     },
     {
-      "series": "ECB_YC_30Y",
-      "date": "2026-12-18",
-      "check": "stale",
-      "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
-    },
-    {
       "series": "ECB_SV_BETA0",
       "date": "2026-12-18",
       "check": "stale",
@@ -125,25 +113,7 @@
       "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
     },
     {
-      "series": "ECB_SV_BETA2",
-      "date": "2026-12-18",
-      "check": "stale",
-      "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
-    },
-    {
       "series": "ECB_SV_BETA3",
-      "date": "2026-12-18",
-      "check": "stale",
-      "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_TAU1",
-      "date": "2026-12-18",
-      "check": "stale",
-      "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_TAU2",
       "date": "2026-12-18",
       "check": "stale",
       "detail": "last value 2026-12-17, due 2026-12-18 (1 business day(s) late)"
@@ -183,12 +153,6 @@
       "date": "2026-12-19",
       "check": "unexpected",
       "detail": "value on a day the calendar says is closed"
-    },
-    {
-      "series": "YF_SX5E",
-      "date": "2026-12-21",
-      "check": "stale",
-      "detail": "last value 2026-12-18, due 2026-12-21 (1 business day(s) late)"
     },
     {
       "series": "YF_SPX",
