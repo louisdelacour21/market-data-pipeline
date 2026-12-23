@@ -4,12 +4,12 @@
   "series": 41,
   "window_days": 7,
   "errors": 3,
-  "warnings": 34,
+  "warnings": 20,
   "info": 0,
   "overridden": 0,
   "blocking": [
     {
-      "series": "YF_SX5E",
+      "series": "YF_SPX",
       "date": "2026-12-23",
       "check": "stale",
       "detail": "last value 2026-12-21, due 2026-12-23 (2 business day(s) late)"
@@ -45,78 +45,6 @@
       "date": "2026-12-23",
       "check": "stale",
       "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_3M",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_1Y",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_2Y",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_5Y",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_10Y",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_YC_30Y",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA0",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA1",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA2",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_BETA3",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_TAU1",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
-    },
-    {
-      "series": "ECB_SV_TAU2",
-      "date": "2026-12-22",
-      "check": "stale",
-      "detail": "last value 2026-12-21, due 2026-12-22 (1 business day(s) late)"
     },
     {
       "series": "UST_3M",
@@ -155,10 +83,10 @@
       "detail": "value on a day the calendar says is closed"
     },
     {
-      "series": "YF_SPX",
-      "date": "2026-12-23",
-      "check": "stale",
-      "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
+      "series": "YF_SX5E",
+      "date": "2026-12-22",
+      "check": "missing",
+      "detail": "business day of the series calendar without a value"
     },
     {
       "series": "YF_N225",
@@ -168,18 +96,6 @@
     },
     {
       "series": "YF_HSI",
-      "date": "2026-12-22",
-      "check": "missing",
-      "detail": "business day of the series calendar without a value"
-    },
-    {
-      "series": "YF_BTC",
-      "date": "2026-12-22",
-      "check": "missing",
-      "detail": "business day of the series calendar without a value"
-    },
-    {
-      "series": "YF_ETH",
       "date": "2026-12-22",
       "check": "missing",
       "detail": "business day of the series calendar without a value"
