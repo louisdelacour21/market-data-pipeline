@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "status": "WITH RESERVATIONS",
+  "series": 41,
+  "window_days": 7,
+  "errors": 0,
+  "warnings": 7,
+  "info": 0,
+  "overridden": 0,
+  "blocking": [],
+  "reservations": [
+    {
+      "series": "YF_EURUSD",
+      "date": "2026-12-19",
+      "check": "unexpected",
+      "detail": "value on a day the calendar says is closed"
+    },
+    {
+      "series": "YF_SX5E",
+      "date": "2026-12-24",
+      "check": "unexpected",
+      "detail": "value on a day the calendar says is closed"
+    },
+    {
+      "series": "FRED_DGS3MO",
+      "date": "2026-12-23",
+      "check": "stale",
+      "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS2",
+      "date": "2026-12-23",
+      "check": "stale",
+      "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS5",
+      "date": "2026-12-23",
+      "check": "stale",
+      "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS10",
+      "date": "2026-12-23",
+      "check": "stale",
+      "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
+    },
+    {
+      "series": "FRED_DGS30",
+      "date": "2026-12-23",
+      "check": "stale",
+      "detail": "last value 2026-12-22, due 2026-12-23 (1 business day(s) late)"
+    }
+  ]
+}
